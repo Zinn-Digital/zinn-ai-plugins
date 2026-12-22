@@ -1,0 +1,11 @@
+{
+  "name": "zinn",
+  "version": "1.0.0",
+  "description": "Zinn Deploy in Gemini CLI: deploy, check, log and roll back your Zinn Digital apps and sites through the Zinn MCP server.",
+  "mcpServers": {
+    "zinn": {
+      "httpUrl": "https://api.zinndigital.com/v1/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

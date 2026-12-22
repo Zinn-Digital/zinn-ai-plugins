@@ -1,0 +1,23 @@
+{
+  "name": "zinn-digital",
+  "owner": {
+    "name": "Zinn Digital",
+    "email": "support@zinndigital.com"
+  },
+  "metadata": {
+    "description": "Zinn Digital plugins for Claude Code: deploy and run apps, sites and hosting from your terminal.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "zinn",
+      "source": "./plugins/zinn",
+      "description": "Zinn Deploy in Claude Code: deploy, check, log and roll back your Zinn Digital apps and sites through the Zinn MCP server (OAuth sign-in, no key to paste).",
+      "version": "1.0.0",
+      "homepage": "https://zinndeploy.com",
+      "license": "GPL-2.0-or-later",
+      "category": "deployment",
+      "keywords": ["deploy", "hosting", "mcp", "wordpress", "containers"]
+    }
+  ]
+}

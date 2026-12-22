@@ -1,0 +1,13 @@
+{
+  "name": "zinn",
+  "version": "1.0.0",
+  "description": "Zinn Deploy in Claude Code: deploy, check, log and roll back your Zinn Digital apps and sites through the Zinn MCP server.",
+  "author": {
+    "name": "Zinn Digital",
+    "url": "https://zinndigital.com"
+  },
+  "homepage": "https://zinndeploy.com",
+  "repository": "https://github.com/Zinn-Digital/zinn-ai-plugins",
+  "license": "GPL-2.0-or-later",
+  "keywords": ["deploy", "hosting", "mcp"]
+}
